@@ -7,4 +7,4 @@ This project uses machine learning to predict Walmart weekly sales based on hist
 
 ## Final Project Presentation
 
-[Watch Our Walmart Sales Forecasting Presentation on YouTube]((https://youtu.be/l2k--SPTKA4?si=xMdl1hyiDVC-0Plx))
+[Watch Our Walmart Sales Forecasting Presentation on YouTube]- (https://youtu.be/l2k--SPTKA4?si=xMdl1hyiDVC-0Plx)
